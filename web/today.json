@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-27",
+  "label": "сьогодні",
+  "group": "1.1",
+  "generatedAt": "2026-12-27T00:16:18.960Z",
+  "source": "ДТЕК",
+  "sourceUpdated": "27.12.2026 01:14",
+  "weather": {
+    "date": "2026-12-27",
+    "fetchedAt": "2026-12-26T23:55:59.128Z",
+    "stale": false,
+    "currentTemp": -0.4,
+    "currentNowTemp": -0.4,
+    "currentNowCode": 3,
+    "currentNowWind": 2.19,
+    "currentNowPressure": 1003.5,
+    "currentNowHumidity": 95,
+    "currentNowGust": 5,
+    "currentNowAt": "2026-12-27T01:45",
+    "todayDate": "2026-12-27",
+    "todayCode": 3,
+    "todayMin": -1.6,
+    "todayMax": -0.2,
+    "todayRain": 18,
+    "todayGust": 5.7,
+    "tomorrowDate": "2026-12-28",
+    "tomorrowMin": -0.4,
+    "tomorrowMax": 0.9,
+    "currentWind": 2.19,
+    "code": 3,
+    "min": -1.6,
+    "max": -0.2,
+    "rain": 18,
+    "gust": 5.7,
+    "soilTemp": 0.6,
+    "soilAt": "02:00",
+    "soilDepthCm": 6,
+    "sunrise": "07:59",
+    "sunset": "16:02",
+    "warnings": [
+      "Можливі заморозки"
+    ],
+    "forecastSource": "Open-Meteo"
+  },
+  "periods": [
+    {
+      "begin": "00:00",
+      "end": "12:30",
+      "power": true
+    },
+    {
+      "begin": "12:30",
+      "end": "16:30",
+      "power": false
+    },
+    {
+      "begin": "16:30",
+      "end": "23:30",
+      "power": true
+    },
+    {
+      "begin": "23:30",
+      "end": "24:00",
+      "power": false
+    }
+  ]
+}
