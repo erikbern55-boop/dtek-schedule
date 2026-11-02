@@ -1,0 +1,70 @@
+{
+  "date": "2027-01-02",
+  "label": "сьогодні",
+  "group": "1.1",
+  "generatedAt": "2027-01-02T20:16:10.935Z",
+  "source": "резервна копія даних ДТЕК",
+  "sourceUpdated": null,
+  "weather": {
+    "date": "2027-01-02",
+    "fetchedAt": "2027-01-02T20:01:35.856Z",
+    "stale": false,
+    "currentTemp": 5,
+    "currentNowTemp": 5,
+    "currentNowCode": 3,
+    "currentNowWind": 3.04,
+    "currentNowPressure": 982.5,
+    "currentNowHumidity": 89,
+    "currentNowGust": 7.1,
+    "currentNowAt": "2027-01-02T22:00",
+    "todayDate": "2027-01-02",
+    "todayCode": 3,
+    "todayMin": 2.5,
+    "todayMax": 7.6,
+    "todayRain": 45,
+    "todayGust": 7.4,
+    "tomorrowDate": "2027-01-03",
+    "tomorrowMin": 3.7,
+    "tomorrowMax": 8.6,
+    "currentWind": 3.04,
+    "code": 3,
+    "min": 2.5,
+    "max": 7.6,
+    "rain": 45,
+    "gust": 7.4,
+    "soilTemp": 4.4,
+    "soilAt": "22:00",
+    "soilDepthCm": 6,
+    "sunrise": "07:59",
+    "sunset": "16:07",
+    "warnings": [],
+    "forecastSource": "Open-Meteo"
+  },
+  "periods": [
+    {
+      "begin": "00:00",
+      "end": "10:00",
+      "power": true
+    },
+    {
+      "begin": "10:00",
+      "end": "12:00",
+      "power": false
+    },
+    {
+      "begin": "12:00",
+      "end": "15:00",
+      "power": true
+    },
+    {
+      "begin": "15:00",
+      "end": "21:30",
+      "power": false
+    },
+    {
+      "begin": "21:30",
+      "end": "24:00",
+      "power": true
+    }
+  ]
+}
