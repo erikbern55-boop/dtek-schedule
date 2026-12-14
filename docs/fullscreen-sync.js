@@ -3,7 +3,12 @@
   const day = /(?:^|[?&])day=tomorrow(?:&|$)/.test(globalThis.location?.search || '') ? 'tomorrow' : 'today';
   const kyivDay = () => new Intl.DateTimeFormat('sv-SE', {timeZone:'Europe/Kyiv'}).format(new Date());
 
+  let checking = false;
   const check = async () => {
+    if (checking) return;
+    checking = true;
+    try {
+    let snapshotKey = '';
     let fresh = false;
     if (day === 'today') {
       try {
@@ -13,6 +18,7 @@
         const canonicalResponse = await fetch('./today.json?t=' + Date.now(), {cache:'no-store'});
         if (!canonicalResponse.ok) throw new Error('canonical Telegram JSON HTTP ' + canonicalResponse.status);
         const canonical = await canonicalResponse.json();
+        snapshotKey = canonical.date + ':' + canonical.generatedAt;
         const normalized = periods => JSON.stringify(periods.map(p => [p.begin,p.end,Boolean(p.power)]));
         if (!Array.isArray(canonical.periods) || !Array.isArray(data.periods) ||
             canonical.date !== data.date ||
@@ -44,15 +50,15 @@
         document.body.appendChild(fallback);
       }
       const frame = fallback.querySelector('iframe');
-      frame.dataset = frame.dataset || {};
-      const frameDay = frame.dataset.day;
-      if (frameDay !== day) {
-        frame.dataset.day = day;
+      const key = day + ':' + (snapshotKey || Math.floor(Date.now()/60000));
+      if (frame.dataset.snapshot !== key) {
+        frame.dataset.snapshot = key;
         frame.src = './' + day + '.html?fullscreen=' + Date.now();
       }
     } else if (fallback) {
       fallback.remove();
     }
+    } finally { checking = false; }
   };
   await check();
   setInterval(check, 60000);
