@@ -32,7 +32,7 @@ function viewerKeyboard(label) {
 
 // A visual redesign must update the existing Telegram photo even if neither
 // the weather timestamp nor the power schedule has changed.
-export const CARD_RENDER_VERSION = "2026-11-26-hourly-weather-condition"
+export const CARD_RENDER_VERSION = "2027-01-02-dtek-group-label"
 
 export function imageNeedsRefresh(lastMessage, { source, update, weatherStamp, countdownTick }) {
   return lastMessage.source !== source ||
@@ -48,6 +48,7 @@ export function buildCaption({ schedule, date, label, source, changeSummary = ""
   const periods = schedule.filter((p) => !p.power)
   const headline = [
     "⚡ <b>СВІТЛОПУЛЬС | СТ «Хімік»</b>",
+    "⚡ <b>Черга ДТЕК 1.1</b>",
     "📅 <b>На " + safe(label) + " · " + safe(ddmmyyyy) + "</b>",
     "",
   ]
