@@ -48,7 +48,7 @@ export function buildCaption({ schedule, date, label, source, changeSummary = ""
   const periods = schedule.filter((p) => !p.power)
   const headline = [
     "⚡ <b>СВІТЛОПУЛЬС | СТ «Хімік»</b>",
-    "⚡ <b>Черга ДТЕК 1.1</b>",
+    "⚡ ДТЕК Київські регіональні електромережі · <b>черга 1.1</b>",
     "📅 <b>На " + safe(label) + " · " + safe(ddmmyyyy) + "</b>",
     "",
   ]
